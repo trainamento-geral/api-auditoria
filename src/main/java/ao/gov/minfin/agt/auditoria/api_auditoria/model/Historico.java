@@ -17,7 +17,7 @@ import lombok.Setter;
 @Setter
 @Entity
 @Table(name="TB_HISTORICO")
-@SequenceGenerator(name = "SEQ_SAFT_HISTORICO", sequenceName = "SEQ_SAFT_HISTORICO", allocationSize = 1)
+@SequenceGenerator(name = "SEQ_HISTORICO", sequenceName = "SEQ_HISTORICO", allocationSize = 50)
 public class Historico {
 
 	@Id

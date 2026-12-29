@@ -15,7 +15,7 @@ import lombok.Setter;
 public class Funcao {
 	@Id
 	@Column(name="CODIGO",length = 20)
-	private String codigo;
+	private String codigo; 
 	
 	@Column(name="DESIGNACAO",length = 80)
 	private String designacao;
